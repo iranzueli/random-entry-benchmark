@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "random-entry-benchmark"
+version = "0.1.0"
+description = "Test whether a trading rule beats random entries that share its exits, direction and period."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.22", "pandas>=1.5"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+test = ["pytest>=7"]
+
+[project.scripts]
+random-entry-benchmark = "random_entry_benchmark.cli:main"
+
+[tool.setuptools]
+packages = ["random_entry_benchmark"]
