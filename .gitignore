@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+# Market data is downloaded by each user, not stored in the repository.
+data/
+*.csv
+*.png
+results*.json
+!docs/*.png
